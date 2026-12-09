@@ -1,0 +1,12 @@
+
+The Cybersecurity Framework Core consists of five Functions: Identify, Protect, Detect, Respond, and Recover. These Functions are the highest level of abstraction included in the Framework and act as the backbone that all other elements are organized around. These five Functions were selected because they represent the five primary pillars for a successful and holistic cybersecurity program.
+
+The Identify Function assists in developing an organizational understanding of managing cybersecurity risk to systems, people, assets, data, and capabilities. Understanding the business context, the resources that support critical functions, and the related cybersecurity risks enables an organization to focus and prioritize its efforts.
+
+The Protect Function outlines appropriate safeguards to ensure delivery of critical infrastructure services and supports the ability to limit or contain the impact of a potential cybersecurity event. This includes protections for identity management and access control, security awareness training, and data security protection.
+
+The Detect Function defines the appropriate activities to identify the occurrence of a cybersecurity event, enabling timely discovery of cybersecurity events through continuous monitoring and detection processes.
+
+The Respond Function includes appropriate activities to take action regarding a detected cybersecurity incident, supporting the ability to contain the impact of a potential incident through response planning and mitigation activities.
+
+Source: NIST Cybersecurity Framework, "The CSF 1.1 Five Functions," National Institute of Standards and Technology. https://www.nist.gov/cyberframework/csf-11-five-functions
